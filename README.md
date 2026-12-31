@@ -1,40 +1,36 @@
-
-<!-- 个人简介-->
-<div align="center" ><a href="https://github.com/EiloPike"> <img src="https://readme-typing-svg.herokuapp.com/?lines=人最大的失败，就是失去自我;强大可以凭借，弱小也可以利用;千磨万击心铸铁，殚精竭虑磨一剑&center=true&size=27" style="width: 80%; max-width: 600px;"> </a> </div>
-<h3 align="center">A young full stack engineer from Changsha, China</h3>
-<!-- 修仙 -->
 <div align="center">
-	<img  src="https://github-immortality.vercel.app/api?username=EiloPike" /><br>
+  <a href="https://github.com/EiloPike">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=%E5%8D%83%E7%A3%A8%E4%B8%87%E5%87%BB%E5%BF%83%E9%93%B8%E9%93%81%EF%BC%8C%E6%AE%9A%E7%B2%BE%E7%AB%AD%E8%99%91%E7%A3%A8%E4%B8%80%E5%89%91;%E4%BA%BA%E6%9C%80%E5%A4%A7%E7%9A%84%E5%A4%B1%E8%B4%A5%EF%BC%8C%E5%B0%B1%E6%98%AF%E5%A4%B1%E5%8E%BB%E8%87%AA%E6%88%91&center=true&size=24" style="width: 80%; max-width: 600px;" />
+  </a>
 </div>
 
-<!-- GitHub 奖杯🏆 -->
+<p align="center">
+  <strong>Full-stack engineer &amp; indie builder from Changsha, China.</strong><br/>
+  Building local-first developer tools, AI agent infrastructure, and native desktop utilities.
+</p>
+
+### Featured Projects
+
+| Project | Stack | Description |
+| :--- | :---: | :--- |
+| **[Tunno](https://github.com/EiloPike/Tunno)** | Go · TypeScript | One desktop ops workbench for you, one zero-credential SSH / SFTP / database gateway for every AI agent (Claude Code, Cursor, Codex, Antigravity &amp; MCP). |
+| **[OverMouse](https://github.com/EiloPike/OverMouse)** | TypeScript | Control your Windows PC from your phone over LAN with a mobile remote controller and lightweight Windows host agent. |
+| **[GuessDraw](https://github.com/EiloPike/GuessDraw)** | C++ · Win32 | Lightweight Windows translucent image overlay utility for drawing reference, tracing, and pixel-level UI comparison. |
+| **[AutoAttack](https://github.com/EiloPike/AutoAttack)** | C++ · Win32 | External Win32 automation utility for Don't Starve Together (no game mod required). |
+
+### GitHub Overview
+
 <div align="center">
-	<img  src="https://github-profile-trophy.vercel.app/?username=EiloPike&theme=gruvbox&row=1&column=7&no-frame=true&no-bg=true" /><br>
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=EiloPike&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EiloPike&hide=html,css,Makefile,Less,Batchfile&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
 </div>
 
-
-<!-- <div align="center"> <img src="https://metrics.lecoq.io/EiloPike?template=classic&config.timezone=Asia%2FShanghai"> </div> -->
-
-### About My Github
 <div align="center">
-  <table style="width:100%;">
-    <tr>
-      <!-- 第一个图片 -->
-      <td align="center">
-	  <img height='160' src="https://github-readme-stats.vercel.app/api?username=EiloPike&show_icons=true&theme=tokyonight" align="center" />
-       <!-- <img height='150' weight='100' src="https://github-readme-stats.vercel.app/api?username=EiloPike&hide_title=true&show_icons=true&line_height=21text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" /> -->
-      </td>
-      <!-- 第二个图片 -->
-      <td align="center">
-	<img height='160' src="https://github-readme-stats.vercel.app/api/top-langs/?username=EiloPike&hide=html,css,ruby,javascript,Makefile,Less,TypeScript,Starlark,Groovy,Batchfile&layout=compact&langs_count=8&theme=tokyonight" />
-        <!-- <img height='150' src="https://github-readme-stats.vercel.app/api/top-langs/?username=EiloPike&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /> -->
-      </td>
-    </tr>
-    <!-- 第三个图片 -->
-    <tr>
-      <td colspan="2" align="center">
-        <img height="220" src="https://github-readme-activity-graph.vercel.app/graph?username=EiloPike&theme=github-compact&hide_border=true&area=true" />
-      </td>
-    </tr>
-  </table>
+  <img height="200" src="https://github-readme-activity-graph.vercel.app/graph?username=EiloPike&theme=github-compact&hide_border=true&area=true" />
 </div>
+
+---
+
+<p align="center">
+  <sub>Reach out via <a href="https://github.com/EiloPike">GitHub</a> or open an issue on <a href="https://github.com/EiloPike/Tunno/issues">Tunno</a>.</sub>
+</p>
